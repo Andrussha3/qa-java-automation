@@ -1,0 +1,7 @@
+shouldNotSendFormWithInvalidCity(String city)
+Washington
+Махач5ала
+Махачк@ла
+
+Лонгопонго
+12345676

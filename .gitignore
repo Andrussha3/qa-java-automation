@@ -1,0 +1,9 @@
+.idea/
+.vscode/
+*.iml
+.gradle/
+build/
+target/
+out/
+.DS_Store
+Thumbs.db
